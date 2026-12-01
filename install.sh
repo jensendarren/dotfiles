@@ -25,3 +25,8 @@ while IFS= read -r -d '' file; do
     cp "$file" "$target"
     echo "Installed  ~/$rel"
 done < <(find "$src" -type f -print0)
+
+if [[ ! -f "${HOME}/.safe-chain/scripts/init-posix.sh" ]]; then
+    echo
+    echo "WARNING: safe-chain is not installed. Install it from https://github.com/AikidoSec/safe-chain"
+fi

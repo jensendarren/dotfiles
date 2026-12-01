@@ -1,6 +1,7 @@
 # Dot Files
 
 - Install "ohmyzsh" [here](https://ohmyz.sh/)
+- Install "safe-chain" [here](https://github.com/AikidoSec/safe-chain) (`.zshrc` sources `~/.safe-chain/scripts/init-posix.sh`)
 - Copy [home_files/.zshrc](./home_files/.zshrc) to `~/.zshrc` (or run `./install.sh`, which backs up your existing dotfiles to `~/.dotfiles_backup/` first)
 - Reload the shell using `source ~/.zshrc`
 

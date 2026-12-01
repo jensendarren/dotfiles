@@ -302,3 +302,5 @@ git() {
 alias sleepoff='sudo pmset -a disablesleep 1 && echo "Sleep disabled: safe to close the lid"'
 alias sleepon='sudo pmset -a disablesleep 0 && echo "Sleep re-enabled"'
 alias sleepstatus='pmset -g | grep -i sleepdisabled'
+
+source /Users/darren/.safe-chain/scripts/init-posix.sh # Safe-chain Zsh initialization script
