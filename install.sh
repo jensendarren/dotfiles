@@ -26,6 +26,12 @@ while IFS= read -r -d '' file; do
     echo "Installed  ~/$rel"
 done < <(find "$src" -type f -print0)
 
+# ssh refuses a config that others can write to, and expects ~/.ssh to be private
+if [[ -d "${HOME}/.ssh" ]]; then
+    chmod 700 "${HOME}/.ssh"
+    [[ -f "${HOME}/.ssh/config" ]] && chmod 600 "${HOME}/.ssh/config"
+fi
+
 if [[ ! -f "${HOME}/.safe-chain/scripts/init-posix.sh" ]]; then
     echo
     echo "WARNING: safe-chain is not installed. Install it from https://github.com/AikidoSec/safe-chain"
